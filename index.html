@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | MTsN 43 Jakarta</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/style.css?v=26">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1 style="margin: 0; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    MTsN 43 JAKARTA
+                </h1>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li class="dropdown-parent">
+                    <a href="javascript:void(0)" style="cursor: default;">Profil ▾</a>
+                    
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Sejarah Madrasah</a></li>
+                        <li><a href="#">Visi & Misi</a></li>
+                        <li><a href="#">Struktur Organisasi</a></li>
+                        <li><a href="#">Sarana Prasarana</a></li>
+                        <li><a href="#">Guru & Staf</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown-parent">
+                    <a href="javascript:void(0)" style="cursor: default;">Akademik ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Kalender Pendidikan</a></li>
+                        <li><a href="#">Jadwal Pelajaran</a></li>
+                        <li><a href="#">Kurikulum Merdeka</a></li>
+                        <li><a href="#">Prestasi Siswa</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown-parent">
+                    <a href="javascript:void(0)" style="cursor: default;">Kesiswaan ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">OSIS & MPK</a></li>
+                        
+                        <li class="submenu-parent">
+                            <a href="javascript:void(0)" style="display: flex; justify-content: space-between;">Ekstrakurikuler <span>▸</span></a>
+                            <ul class="submenu">
+                                <li><a href="#">🏀 Basket</a></li>
+                                <li><a href="#">⚽ Futsal</a></li>
+                                <li><a href="#">🤖 Robotik</a></li>
+                                <li><a href="#">⛑️ PMR</a></li>
+                                <li><a href="#">🇮🇩 Paskibra</a></li>
+                                <li><a href="#">⚜️ Pramuka</a></li>
+                                <li><a href="#">💻 Club Informatika</a></li>
+                                <li><a href="#">💃 Tari Saman</a></li>
+                                <li><a href="#">🕌 BMC (Rohis)</a></li>
+                                <li><a href="#">Lainnya...</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Tata Tertib Siswa</a></li>
+                        <li><a href="#">Prestasi Siswa</a></li>
+                        <li><a href="#">Data Alumni</a></li>
+                    </ul>
+                </li>
+                <li><a href="src/pages/ppdb.html">PPDB</a></li>
+                
+                <li><a href="#" id="btn-app-eassessment" target="_blank" class="nav-btn btn-eass">💻 E-ASSESSMENT</a></li>
+                <li><a href="#" id="btn-app-rdm" target="_blank" class="nav-btn btn-rdm">📊 RDM</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-logo">
+                <img src="public/images/logo.png" alt="Logo MTsN 43" onerror="this.src='https://i.imgur.com/B5fi1jl.png'">
+            </div>
+            
+            <div class="hero-text">
+                <h2 id="hero-title">Selamat Datang di MTsN 43 Jakarta</h2>
+                <p id="hero-subtitle">Membentuk Generasi Islami, Cerdas, Berprestasi, dan Berakhlak Mulia</p>
+                <a href="#berita" class="btn btn-primary">Lihat Berita Terbaru</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <h3 id="stat-siswa">500+</h3>
+                <p>Siswa Aktif</p>
+            </div>
+            <div class="stat-item">
+                <h3 id="stat-guru">45</h3>
+                <p>Guru & Staf</p>
+            </div>
+            <div class="stat-item">
+                <h3 id="stat-ekskul">12</h3>
+                <p>Ekstrakurikuler</p>
+            </div>
+            <div class="stat-item">
+                <h3 id="stat-akreditasi">A</h3>
+                <p>Akreditasi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="berita" class="news page-news">
+        <div class="container">
+            <div class="news-layout-wrapper">
+                
+                <div class="news-sidebar-left"></div>
+
+                <div class="news-main-content">
+                    
+                    <div class="section-header" style="margin-bottom: 1.5rem; border-bottom: none; text-align: left;">
+                        <h2 style="color: var(--primary-color); font-size: 2rem;">Berita & Pengumuman</h2>
+                        <p style="color: #666;">Informasi Terbaru Seputar Kegiatan MTsN 43 Jakarta</p>
+                    </div>
+
+                    <div class="search-box-top">
+                        <input type="text" placeholder="Cari berita..." id="search-input">
+                        <button id="search-btn">Cari</button>
+                    </div>
+
+                    <div class="news-grid">
+                        </div>
+
+                </div>
+
+                <div class="news-sidebar-right"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <h2 style="display: flex; align-items: center; gap: 10px;">
+                    <img src="public/images/logo.png" alt="Logo" style="height: 40px;" onerror="this.src='https://i.imgur.com/B5fi1jl.png'"> 
+                    MTsN 43 Jakarta
+                </h2>
+                <p>Madrasah Tsanawiyah Negeri 43 Jakarta berkomitmen untuk memberikan pelayanan pendidikan terbaik berlandaskan nilai-nilai Islam.</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Hubungi Kami</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px;">📍 Jl. Contoh Alamat Sekolah No. 43</li>
+                    <li style="margin-bottom: 10px;">📞 (021) 12345678</li>
+                    <li style="margin-bottom: 10px;">✉️ info@mtsn43jkt.sch.id</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MTsN 43 Jakarta. All Rights Reserved.</p>
+            <p style="margin-top: 15px;">
+                <a href="src/pages/admin.html" style="color: #666; font-size: 0.8rem; text-decoration: none; border-bottom: 1px dashed #666; padding-bottom: 2px;">Masuk sebagai Administrator</a>
+            </p>
+        </div>
+    </footer>
+
+    <script type="module" src="src/js/news.js"></script>
+
+</body>
+</html>
